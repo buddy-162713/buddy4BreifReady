@@ -1,0 +1,100 @@
+.trading-hero-root {
+  isolation: isolate;
+}
+
+.trading-hero-root .trading-section {
+  padding: 6px 48px 72px;
+}
+
+.trading-hero-root .trading-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 680px;
+  border-radius: 24px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  align-items: center;
+  gap: 28px;
+  padding: 48px 48px 56px;
+  background: linear-gradient(135deg, rgba(11, 18, 44, 0.56) 0%, rgba(15, 22, 54, 0.44) 100%);
+  border: 1px solid rgba(240, 215, 161, 0.22);
+  box-shadow: 0 28px 80px rgba(3, 8, 28, 0.55);
+}
+
+.trading-hero-root .hero-bg-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.24;
+  z-index: -3;
+  pointer-events: none;
+}
+
+.trading-hero-root .hero-shade {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+      circle at 75% 45%,
+      rgba(77, 140, 255, 0.16) 0%,
+      rgba(29, 211, 176, 0.1) 36%,
+      rgba(9, 14, 38, 0.62) 86%
+    ),
+    linear-gradient(180deg, rgba(8, 14, 36, 0.25) 0%, rgba(7, 12, 34, 0.62) 100%);
+  z-index: -2;
+  pointer-events: none;
+}
+
+.trading-hero-root .hero-sparkles {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.trading-hero-root .hero-copy {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.trading-hero-root .hero-hologram-panel {
+  position: relative;
+  z-index: 2;
+  height: 556px;
+  border-radius: 20px;
+  background: radial-gradient(circle at center, rgba(14, 24, 58, 0.66) 0%, rgba(7, 12, 34, 0.44) 100%);
+  border: 1px solid rgba(240, 215, 161, 0.2);
+  overflow: hidden;
+}
+
+@media (max-width: 1180px) {
+  .trading-hero-root .trading-section {
+    padding: 6px 24px 56px;
+  }
+  .trading-hero-root .trading-hero {
+    grid-template-columns: 1fr;
+    padding: 36px 24px;
+  }
+  .trading-hero-root .hero-hologram-panel {
+    height: 490px;
+  }
+}
+
+@media (max-width: 767px) {
+  .trading-hero-root .trading-section {
+    padding: 4px 16px 48px;
+  }
+  .trading-hero-root .trading-hero {
+    padding: 28px 18px;
+    border-radius: 20px;
+  }
+  .trading-hero-root .hero-hologram-panel {
+    height: 480px;
+  }
+}

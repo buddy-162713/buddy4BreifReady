@@ -1,0 +1,19 @@
+.card-and-financial-root {
+  isolation: isolate;
+}
+
+.card-and-financial-root .brief-section {
+  padding: 88px 48px 96px;
+  background: transparent;
+}
+
+.card-and-financial-root .brief-shell {
+  max-width: 1380px;
+  margin: 0 auto;
+}
+
+@media (max-width: 767px) {
+  .card-and-financial-root .brief-section {
+    padding: 56px 16px 64px;
+  }
+}

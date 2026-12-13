@@ -1,0 +1,6 @@
+{
+  "name": "buddy4BriefReady",
+  "description": "From vague requests to crystal-clear project briefs. Conversational AI requirements analyst with eight-category deterministic scoring and editable brief generation by ZES MERAKI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

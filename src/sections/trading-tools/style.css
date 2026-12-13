@@ -1,0 +1,66 @@
+.trading-tools-root {
+  isolation: isolate;
+}
+
+.trading-tools-root .tools-section {
+  position: relative;
+  padding: 72px 48px 96px;
+  background: transparent;
+  overflow: clip;
+}
+
+.trading-tools-root .intro {
+  max-width: 920px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.trading-tools-root .carousel-shell {
+  max-width: 1380px;
+  margin: 0 auto;
+}
+
+.trading-tools-root .toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.trading-tools-root .track-window {
+  overflow: hidden;
+  padding: 8px 0 16px;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.trading-tools-root .track-list {
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.trading-tools-root .slot-slide {
+  flex: 0 0 calc((100% - 48px) / 3);
+  min-width: 0;
+}
+
+@media (max-width: 1120px) {
+  .trading-tools-root .slot-slide {
+    flex: 0 0 calc((100% - 24px) / 2);
+  }
+}
+
+@media (max-width: 767px) {
+  .trading-tools-root .tools-section {
+    padding: 48px 16px 64px;
+  }
+  .trading-tools-root .slot-slide {
+    flex: 0 0 100%;
+  }
+}

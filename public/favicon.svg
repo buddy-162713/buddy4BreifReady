@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#05060B"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#D5A94D" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Document & checklist base -->
+  <path d="M18 14C18 11.7909 19.7909 10 22 10H38L48 20V50C48 52.2091 46.2091 54 44 54H22C19.7909 54 18 52.2091 18 50V14Z" fill="#0B1020" stroke="#F0D7A1" stroke-width="2"/>
+  <path d="M38 10V18C38 19.1046 38.8954 20 40 20H48" stroke="#D5A94D" stroke-width="2" stroke-linecap="round"/>
+  <!-- Restrained Karnataka yellow-and-red corner ribbon -->
+  <path d="M18 18L26 10H22C19.7909 10 18 11.7909 18 14V18Z" fill="#D5A94D"/>
+  <path d="M18 22L30 10H26L18 18V22Z" fill="#C73542"/>
+  <!-- AI network connections -->
+  <circle cx="26" cy="28" r="2.2" fill="#4D8CFF"/>
+  <circle cx="38" cy="26" r="2.2" fill="#4D8CFF"/>
+  <circle cx="33" cy="34" r="2.2" fill="#7453C6"/>
+  <path d="M26 28L38 26M26 28L33 34M38 26L33 34" stroke="#4D8CFF" stroke-width="1.4" stroke-opacity="0.8"/>
+  <!-- Golden checkmark -->
+  <path d="M25 42L30.5 47.5L42 36" stroke="#D5A94D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

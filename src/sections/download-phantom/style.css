@@ -1,0 +1,20 @@
+.download-phantom-root {
+  isolation: isolate;
+}
+
+.download-phantom-root .workspace-section {
+  position: relative;
+  padding: 88px 48px 96px;
+  background: transparent;
+}
+
+.download-phantom-root .workspace-shell {
+  max-width: 1380px;
+  margin: 0 auto;
+}
+
+@media (max-width: 767px) {
+  .download-phantom-root .workspace-section {
+    padding: 56px 16px 64px;
+  }
+}
